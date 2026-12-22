@@ -76,7 +76,7 @@ class _ShaderSamplerBuilder extends SingleChildRenderObjectWidget {
   @override
   RenderObject createRenderObject(BuildContext context) {
     return _RenderShaderSamplerBuilderWidget(
-      devicePixelRatio: MediaQuery.of(context).devicePixelRatio,
+      devicePixelRatio: MediaQuery.devicePixelRatioOf(context),
       builder: builder,
       enabled: enabled,
     );
@@ -85,7 +85,7 @@ class _ShaderSamplerBuilder extends SingleChildRenderObjectWidget {
   @override
   void updateRenderObject(BuildContext context, covariant RenderObject renderObject) {
     (renderObject as _RenderShaderSamplerBuilderWidget)
-      ..devicePixelRatio = MediaQuery.of(context).devicePixelRatio
+      ..devicePixelRatio = MediaQuery.devicePixelRatioOf(context)
       ..builder = builder
       ..enabled = enabled;
   }
