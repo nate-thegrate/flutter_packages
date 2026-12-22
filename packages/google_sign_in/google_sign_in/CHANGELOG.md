@@ -1,5 +1,6 @@
-## NEXT
+## 7.2.1
 
+* Uses `MediaQuery.devicePixelRatioOf` instead of `MediaQuery.of` in `GoogleUserCircleAvatar`.
 * Updates minimum supported SDK version to Flutter 3.44/Dart 3.12.
 * Updates README to reflect currently supported OS versions for the latest
   versions of the endorsed platform implementations.

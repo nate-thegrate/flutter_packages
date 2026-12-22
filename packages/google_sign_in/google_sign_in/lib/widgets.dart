@@ -87,7 +87,7 @@ class GoogleUserCircleAvatar extends StatelessWidget {
     }
 
     // Add a sizing directive to the profile photo URL.
-    final double size = MediaQuery.of(context).devicePixelRatio * constraints.maxWidth;
+    final double size = MediaQuery.devicePixelRatioOf(context) * constraints.maxWidth;
     final String sizedPhotoUrl = fife.addSizeDirectiveToUrl(photoUrl, size);
 
     // Fade the photo in over the top of the placeholder.
