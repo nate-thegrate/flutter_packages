@@ -49,7 +49,7 @@ class _CupertinoPickerExampleState extends State<CupertinoPickerExample> {
         height: 216,
         padding: const .only(top: 6.0),
         // The Bottom margin is provided to align the popup above the system navigation bar.
-        margin: .only(bottom: MediaQuery.of(context).viewInsets.bottom),
+        margin: .only(bottom: MediaQuery.viewInsetsOf(context).bottom),
         // Provide a background color for the popup.
         color: CupertinoColors.systemBackground.resolveFrom(context),
         // Use a SafeArea widget to avoid system overlaps.

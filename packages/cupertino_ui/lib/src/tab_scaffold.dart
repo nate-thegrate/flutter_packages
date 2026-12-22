@@ -329,7 +329,7 @@ class _CupertinoTabScaffoldState extends State<CupertinoTabScaffold> with Restor
   @override
   Widget build(BuildContext context) {
     final MediaQueryData existingMediaQuery = MediaQuery.of(context);
-    MediaQueryData newMediaQuery = MediaQuery.of(context);
+    var newMediaQuery = existingMediaQuery;
 
     Widget content = _TabSwitchingView(
       currentTabIndex: _controller.index,

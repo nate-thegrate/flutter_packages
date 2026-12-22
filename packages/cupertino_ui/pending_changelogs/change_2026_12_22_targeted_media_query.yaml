@@ -1,0 +1,3 @@
+changelog: |
+  - Avoids a duplicate `MediaQuery.of` lookup in `CupertinoTabScaffold` and updates picker examples to use `MediaQuery.viewInsetsOf`.
+version: patch
