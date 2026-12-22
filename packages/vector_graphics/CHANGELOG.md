@@ -1,3 +1,7 @@
+## 1.3.3
+
+* Uses `MediaQuery.maybeDevicePixelRatioOf` instead of `MediaQuery.maybeOf`.
+
 ## 1.3.2
 
 * Fixes a pattern fill also filling later shapes and text that share its paint.

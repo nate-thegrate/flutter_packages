@@ -572,7 +572,7 @@ class _RawVectorGraphicWidget extends SingleChildRenderObjectWidget {
       pictureInfo,
       assetKey,
       colorFilter,
-      MediaQuery.maybeOf(context)?.devicePixelRatio ?? 1.0,
+      MediaQuery.maybeDevicePixelRatioOf(context) ?? 1.0,
       opacity,
       scale,
     );
@@ -584,7 +584,7 @@ class _RawVectorGraphicWidget extends SingleChildRenderObjectWidget {
       ..pictureInfo = pictureInfo
       ..assetKey = assetKey
       ..colorFilter = colorFilter
-      ..devicePixelRatio = MediaQuery.maybeOf(context)?.devicePixelRatio ?? 1.0
+      ..devicePixelRatio = MediaQuery.maybeDevicePixelRatioOf(context) ?? 1.0
       ..opacity = opacity
       ..scale = scale;
   }
