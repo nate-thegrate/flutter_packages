@@ -129,8 +129,9 @@ class _MyHomePageState extends State<_MyHomePage> {
 
   @override
   Widget build(BuildContext context) {
-    if (_dimension > MediaQuery.of(context).size.width - 10.0) {
-      _dimension = MediaQuery.of(context).size.width - 10.0;
+    final double maxDimension = MediaQuery.widthOf(context) - 10.0;
+    if (_dimension > maxDimension) {
+      _dimension = maxDimension;
     }
     return Scaffold(
       appBar: AppBar(title: Text(widget.title)),
@@ -138,7 +139,7 @@ class _MyHomePageState extends State<_MyHomePage> {
         children: <Widget>[
           Slider(
             min: 5.0,
-            max: MediaQuery.of(context).size.width - 10.0,
+            max: maxDimension,
             value: _dimension,
             onChanged: (double val) {
               setState(() => _dimension = val);
